@@ -1,1 +1,1 @@
-# EventAura
+# EventAura - Event Planning Web Application
