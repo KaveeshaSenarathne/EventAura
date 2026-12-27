@@ -7,3 +7,11 @@ budgets, and schedules efficiently. To address this issue, you are required to d
 develop a Smart Event Planner Web Application that allows customers to browse event 
 packages, make bookings, calculate event budgets, and manage event details through an 
 interactive client-side web application.</p>
+
+---
+
+## Introduction of EventAura
+
+<p align="justify">The application should provide a modern, responsive, and user-friendly interface while 
+demonstrating the use of HTML, CSS, JavaScript, DOM manipulation, form validation, local 
+storage, and web security best practices.</p>
