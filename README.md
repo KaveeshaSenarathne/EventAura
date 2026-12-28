@@ -12,6 +12,6 @@ interactive client-side web application.</p>
 
 ## Introduction of EventAura
 
-<p align="justify">The application should provide a modern, responsive, and user-friendly interface while 
+<p align="justify">The application provides a modern, responsive, and user-friendly interface while 
 demonstrating the use of HTML, CSS, JavaScript, DOM manipulation, form validation, local 
 storage, and web security best practices.</p>
