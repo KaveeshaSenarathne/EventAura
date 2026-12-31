@@ -15,3 +15,5 @@ interactive client-side web application.</p>
 <p align="justify">The application provides a modern, responsive, and user-friendly interface while 
 demonstrating the use of HTML, CSS, JavaScript, DOM manipulation, form validation, local 
 storage, and web security best practices.</p>
+
+### Features
