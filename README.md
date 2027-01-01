@@ -26,5 +26,9 @@ storage, and web security best practices.</p>
 
 ### Main Pages
 
+- **Home**
+- **About Us**
+- 
+
 ---
 
