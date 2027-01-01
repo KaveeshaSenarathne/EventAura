@@ -28,7 +28,11 @@ storage, and web security best practices.</p>
 
 - **Home**
 - **About Us**
-- 
+- **Packages**
+- **Booking**
+- **Blog**
+- **Contact Us**
+- **Profile**
 
 ---
 
