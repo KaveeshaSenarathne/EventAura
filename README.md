@@ -26,13 +26,13 @@ storage, and web security best practices.</p>
 
 ### Main Pages
 
-- **Home**
-- **About Us**
-- **Packages**
-- **Booking**
-- **Blog**
-- **Contact Us**
-- **Profile**
+- **Home:**
+- **About Us:**
+- **Packages:**
+- **Booking:**
+- **Blog:**
+- **Contact Us:**
+- **Profile:**
 
 ---
 
