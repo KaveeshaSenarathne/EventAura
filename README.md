@@ -16,7 +16,7 @@ interactive client-side web application.</p>
 demonstrating the use of HTML, CSS, JavaScript, DOM manipulation, form validation, local 
 storage, and web security best practices.</p>
 
-**Live:**
+**Live:** https://kaveeshasenarathne.github.io/EventAura/
 
 ---
 
